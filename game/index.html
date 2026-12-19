@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberline Rescue — a dawn mountain flight game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="sky" width="1280" height="720" aria-label="Emberline Rescue flight view"></canvas>
+  <section id="briefing">
+    <h1>EMBERLINE RESCUE</h1>
+    <p class="tag">One red rescue plane. One cold valley. Four jobs before the fuel runs thin.</p>
+    <ol>
+      <li>Climb through the amber beacon ring.</li>
+      <li>Drop the supply crate on the stranded camp.</li>
+      <li>Make a low photo pass by the fire tower.</li>
+      <li>Land on the far valley strip.</li>
+    </ol>
+    <p class="keys">
+      <b>W / S</b> throttle &nbsp; <b>A / D</b> or <b>&larr; &rarr;</b> bank &nbsp;
+      <b>&uarr; &darr;</b> climb / descend &nbsp; <b>Space</b> drop crate<br>
+      <b>F</b> photo &nbsp; <b>C</b> chase / cockpit &nbsp; <b>Mouse drag</b> steer &nbsp;
+      <b>P</b> pause &nbsp; <b>R</b> restart sortie
+    </p>
+    <button id="launch" type="button">Start engine</button>
+    <p class="fine">Fuel burns with the square of throttle. Hard arrivals bend the airframe.
+    A clean landing refuels, repairs, and sends you out again on a shifted route.</p>
+  </section>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
